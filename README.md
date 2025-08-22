@@ -51,7 +51,7 @@ solana-streamer = "1.18.16"
 2. Clone this repository:
 
     ```sh
-    git clone git@github.com:JoshuaSum/solana-txn.git
+    git clone https://github.com/0xRustPro/solana-block-listener.git
     cd solana-block-listener
     ```
 
